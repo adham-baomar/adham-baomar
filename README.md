@@ -1,13 +1,13 @@
 # Hi, I'm Adham BAOMAR 👋
 
 **Cybersecurity Engineer — Active Directory & Identity Security**
-8+ years on critical IT infrastructures (defense, public sector). I design, audit and harden Active Directory estates: **Tiering Model (T0/T1/T2)**, **Authentication Policy Silos**, **Kerberos Armoring (FAST)** and **two-tier AD CS PKI**, aligned with **ANSSI** and **CIS** guidance.
+9+ years on critical IT infrastructures (defense, public sector). I design, audit and harden Active Directory estates: **Tiering Model (T0/T1/T2)**, **Authentication Policy Silos**, **Kerberos Armoring (FAST)** and **two-tier AD CS PKI**, aligned with **ANSSI** and **CIS** guidance.
 Based in Île-de-France, France · Open to AD security expert roles.
 
 ## 🔧 Featured Projects
 
-### [Rempart v2.0.0](https://adham-baomar.github.io/rempart-en.html)
-Offline AD & AD CS audit tool written in **Go**: read-only collection, **124 YAML rules**, multi-hop attack graph, built for **air-gapped** environments.
+### [Rempart v4.0.0](https://adham-baomar.github.io/rempart-en.html)
+Offline AD & AD CS audit tool written in **Go**: read-only collection, **150 YAML rules**, multi-hop attack graph, what-if remediation simulator (`simulate`), local web UI, Pester and Sigma export, built for **air-gapped** environments.
 
 ### [AD-PKI Architecture Lab](https://adham-baomar.github.io/ad-lab-en.html)
 Air-gapped reference architecture for Active Directory & PKI: T0/T1/T2 Tiering, Kerberos FAST, two-tier AD CS, **27 hardening GPOs**, **PingCastle score 20/100**.
